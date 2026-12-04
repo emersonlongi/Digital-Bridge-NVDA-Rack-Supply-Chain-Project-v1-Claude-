@@ -1,17 +1,17 @@
 {
-  "as_of_utc": "2026-12-03 06:10 UTC",
-  "latest_period": "2026-10",
-  "index_yoy": 74.4,
+  "as_of_utc": "2026-12-04 14:17 UTC",
+  "latest_period": "2026-11",
+  "index_yoy": 74.2,
   "n_companies": 16,
   "buckets": [
     {
       "bucket": "CCL / laminate",
-      "yoy": 203.1,
+      "yoy": 226.1,
       "n": 1
     },
     {
       "bucket": "BMC",
-      "yoy": 177.8,
+      "yoy": 150.7,
       "n": 1
     },
     {
@@ -75,19 +75,19 @@
       "stock_id": "2383",
       "name": "Elite Material",
       "bucket": "CCL / laminate",
-      "period": "2026-10",
-      "revenue": 24472758000.0,
-      "yoy": 203.1,
-      "mom": 13.7
+      "period": "2026-11",
+      "revenue": 26512098000.0,
+      "yoy": 226.1,
+      "mom": 8.3
     },
     {
       "stock_id": "5274",
       "name": "ASPEED",
       "bucket": "BMC",
-      "period": "2026-10",
-      "revenue": 2029553000.0,
-      "yoy": 177.8,
-      "mom": 24.0
+      "period": "2026-11",
+      "revenue": 2106515000.0,
+      "yoy": 150.7,
+      "mom": 3.8
     },
     {
       "stock_id": "2376",
@@ -218,10 +218,6 @@
   ],
   "history": [
     {
-      "period": "2025-10",
-      "yoy": 46.8
-    },
-    {
       "period": "2025-11",
       "yoy": 57.1
     },
@@ -268,6 +264,10 @@
     {
       "period": "2026-10",
       "yoy": 74.4
+    },
+    {
+      "period": "2026-11",
+      "yoy": 188.4
     }
   ],
   "missing": []
