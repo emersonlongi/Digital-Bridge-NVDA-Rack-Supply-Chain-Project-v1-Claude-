@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-04 14:17 UTC",
+  "as_of_utc": "2026-12-05 15:11 UTC",
   "latest_period": "2026-11",
-  "index_yoy": 74.2,
+  "index_yoy": 75.4,
   "n_companies": 16,
   "buckets": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "bucket": "Copper interconnect / cable",
-      "yoy": 80.0,
+      "yoy": 68.9,
       "n": 1
     },
     {
@@ -40,14 +40,14 @@
       "n": 1
     },
     {
-      "bucket": "Rack integration",
-      "yoy": 45.7,
-      "n": 1
+      "bucket": "Liquid cooling",
+      "yoy": 52.8,
+      "n": 2
     },
     {
-      "bucket": "Liquid cooling",
-      "yoy": 39.5,
-      "n": 2
+      "bucket": "Rack integration",
+      "yoy": 49.3,
+      "n": 1
     },
     {
       "bucket": "Power (PSU)",
@@ -126,13 +126,22 @@
       "mom": -4.3
     },
     {
+      "stock_id": "3324",
+      "name": "Auras Technology",
+      "bucket": "Liquid cooling",
+      "period": "2026-11",
+      "revenue": 4186386000.0,
+      "yoy": 71.3,
+      "mom": 24.2
+    },
+    {
       "stock_id": "3665",
       "name": "BizLink",
       "bucket": "Copper interconnect / cable",
-      "period": "2026-10",
-      "revenue": 11846162000.0,
-      "yoy": 80.0,
-      "mom": 26.9
+      "period": "2026-11",
+      "revenue": 11042832000.0,
+      "yoy": 68.9,
+      "mom": -6.8
     },
     {
       "stock_id": "3037",
@@ -156,19 +165,10 @@
       "stock_id": "2317",
       "name": "Hon Hai (Foxconn)",
       "bucket": "Rack integration",
-      "period": "2026-10",
-      "revenue": 1305319612000.0,
-      "yoy": 45.7,
-      "mom": 12.7
-    },
-    {
-      "stock_id": "3324",
-      "name": "Auras Technology",
-      "bucket": "Liquid cooling",
-      "period": "2026-10",
-      "revenue": 3372007000.0,
-      "yoy": 44.7,
-      "mom": 16.9
+      "period": "2026-11",
+      "revenue": 1260797140000.0,
+      "yoy": 49.3,
+      "mom": -3.4
     },
     {
       "stock_id": "3017",
@@ -267,7 +267,7 @@
     },
     {
       "period": "2026-11",
-      "yoy": 188.4
+      "yoy": 113.3
     }
   ],
   "missing": []
