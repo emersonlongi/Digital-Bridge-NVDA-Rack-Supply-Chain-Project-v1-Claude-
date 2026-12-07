@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-06 15:12 UTC",
+  "as_of_utc": "2026-12-07 18:23 UTC",
   "latest_period": "2026-11",
-  "index_yoy": 75.4,
+  "index_yoy": 73.7,
   "n_companies": 16,
   "buckets": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "bucket": "Server boards",
-      "yoy": 136.7,
+      "yoy": 104.9,
       "n": 1
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "bucket": "Liquid cooling",
-      "yoy": 52.8,
+      "yoy": 55.0,
       "n": 2
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "bucket": "Connectors / sockets",
-      "yoy": -39.4,
+      "yoy": -38.3,
       "n": 1
     }
   ],
@@ -90,15 +90,6 @@
       "mom": 3.8
     },
     {
-      "stock_id": "2376",
-      "name": "Gigabyte",
-      "bucket": "Server boards",
-      "period": "2026-10",
-      "revenue": 67036128000.0,
-      "yoy": 136.7,
-      "mom": 6.2
-    },
-    {
       "stock_id": "3231",
       "name": "Wistron",
       "bucket": "ODM integration",
@@ -106,6 +97,15 @@
       "revenue": 402614772000.0,
       "yoy": 117.6,
       "mom": 5.7
+    },
+    {
+      "stock_id": "2376",
+      "name": "Gigabyte",
+      "bucket": "Server boards",
+      "period": "2026-11",
+      "revenue": 62952601000.0,
+      "yoy": 104.9,
+      "mom": -6.1
     },
     {
       "stock_id": "2382",
@@ -174,10 +174,10 @@
       "stock_id": "3017",
       "name": "Asia Vital Components",
       "bucket": "Liquid cooling",
-      "period": "2026-10",
-      "revenue": 22102758000.0,
-      "yoy": 34.4,
-      "mom": 5.2
+      "period": "2026-11",
+      "revenue": 24130820000.0,
+      "yoy": 38.8,
+      "mom": 9.2
     },
     {
       "stock_id": "2301",
@@ -210,10 +210,10 @@
       "stock_id": "4966",
       "name": "Lotes",
       "bucket": "Connectors / sockets",
-      "period": "2026-10",
-      "revenue": 674478000.0,
-      "yoy": -39.4,
-      "mom": -55.1
+      "period": "2026-11",
+      "revenue": 799902000.0,
+      "yoy": -38.3,
+      "mom": 18.6
     }
   ],
   "history": [
@@ -267,7 +267,7 @@
     },
     {
       "period": "2026-11",
-      "yoy": 113.3
+      "yoy": 84.0
     }
   ],
   "missing": []
