@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-08 17:37 UTC",
+  "as_of_utc": "2026-12-09 19:55 UTC",
   "latest_period": "2026-11",
-  "index_yoy": 71.6,
+  "index_yoy": 74.5,
   "n_companies": 16,
   "buckets": [
     {
@@ -25,13 +25,13 @@
       "n": 3
     },
     {
-      "bucket": "Copper interconnect / cable",
-      "yoy": 68.9,
+      "bucket": "Substrate / PCB",
+      "yoy": 71.1,
       "n": 1
     },
     {
-      "bucket": "Substrate / PCB",
-      "yoy": 67.6,
+      "bucket": "Copper interconnect / cable",
+      "yoy": 68.9,
       "n": 1
     },
     {
@@ -45,23 +45,23 @@
       "n": 2
     },
     {
+      "bucket": "Power (PSU)",
+      "yoy": 54.5,
+      "n": 1
+    },
+    {
       "bucket": "Rack integration",
       "yoy": 49.3,
       "n": 1
     },
     {
-      "bucket": "Power (PSU)",
-      "yoy": 32.0,
-      "n": 1
-    },
-    {
       "bucket": "Power + liquid cooling",
-      "yoy": 30.1,
+      "yoy": 42.4,
       "n": 1
     },
     {
       "bucket": "Chassis",
-      "yoy": 15.8,
+      "yoy": 23.7,
       "n": 1
     },
     {
@@ -135,6 +135,15 @@
       "mom": 24.2
     },
     {
+      "stock_id": "3037",
+      "name": "Unimicron",
+      "bucket": "Substrate / PCB",
+      "period": "2026-11",
+      "revenue": 19751418000.0,
+      "yoy": 71.1,
+      "mom": 4.0
+    },
+    {
       "stock_id": "3665",
       "name": "BizLink",
       "bucket": "Copper interconnect / cable",
@@ -142,15 +151,6 @@
       "revenue": 11042832000.0,
       "yoy": 68.9,
       "mom": -6.8
-    },
-    {
-      "stock_id": "3037",
-      "name": "Unimicron",
-      "bucket": "Substrate / PCB",
-      "period": "2026-10",
-      "revenue": 18986087000.0,
-      "yoy": 67.6,
-      "mom": 1.8
     },
     {
       "stock_id": "2330",
@@ -162,6 +162,15 @@
       "mom": 14.7
     },
     {
+      "stock_id": "2301",
+      "name": "Lite-On Technology",
+      "bucket": "Power (PSU)",
+      "period": "2026-11",
+      "revenue": 22004825000.0,
+      "yoy": 54.5,
+      "mom": 9.6
+    },
+    {
       "stock_id": "2317",
       "name": "Hon Hai (Foxconn)",
       "bucket": "Rack integration",
@@ -169,6 +178,15 @@
       "revenue": 1260797140000.0,
       "yoy": 49.3,
       "mom": -3.4
+    },
+    {
+      "stock_id": "2308",
+      "name": "Delta Electronics",
+      "bucket": "Power + liquid cooling",
+      "period": "2026-11",
+      "revenue": 71958955000.0,
+      "yoy": 42.4,
+      "mom": -3.6
     },
     {
       "stock_id": "3017",
@@ -180,31 +198,13 @@
       "mom": 9.2
     },
     {
-      "stock_id": "2301",
-      "name": "Lite-On Technology",
-      "bucket": "Power (PSU)",
-      "period": "2026-10",
-      "revenue": 20071126000.0,
-      "yoy": 32.0,
-      "mom": 6.5
-    },
-    {
-      "stock_id": "2308",
-      "name": "Delta Electronics",
-      "bucket": "Power + liquid cooling",
-      "period": "2026-10",
-      "revenue": 74666163000.0,
-      "yoy": 30.1,
-      "mom": 14.2
-    },
-    {
       "stock_id": "8210",
       "name": "Chenbro",
       "bucket": "Chassis",
-      "period": "2026-10",
-      "revenue": 2307916000.0,
-      "yoy": 15.8,
-      "mom": -6.8
+      "period": "2026-11",
+      "revenue": 2518810000.0,
+      "yoy": 23.7,
+      "mom": 9.1
     },
     {
       "stock_id": "4966",
@@ -267,7 +267,7 @@
     },
     {
       "period": "2026-11",
-      "yoy": 85.5
+      "yoy": 75.5
     }
   ],
   "missing": []
