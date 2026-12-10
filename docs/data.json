@@ -1,7 +1,7 @@
 {
-  "as_of_utc": "2026-12-09 19:55 UTC",
+  "as_of_utc": "2026-12-10 21:56 UTC",
   "latest_period": "2026-11",
-  "index_yoy": 74.5,
+  "index_yoy": 74.7,
   "n_companies": 16,
   "buckets": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "bucket": "Foundry / CoWoS (anchor)",
-      "yoy": 59.7,
+      "yoy": 63.5,
       "n": 1
     },
     {
@@ -156,10 +156,10 @@
       "stock_id": "2330",
       "name": "TSMC",
       "bucket": "Foundry / CoWoS (anchor)",
-      "period": "2026-10",
-      "revenue": 586890319000.0,
-      "yoy": 59.7,
-      "mom": 14.7
+      "period": "2026-11",
+      "revenue": 561906541000.0,
+      "yoy": 63.5,
+      "mom": -4.3
     },
     {
       "stock_id": "2301",
@@ -267,7 +267,7 @@
     },
     {
       "period": "2026-11",
-      "yoy": 75.5
+      "yoy": 74.7
     }
   ],
   "missing": []
